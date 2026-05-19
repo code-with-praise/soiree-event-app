@@ -1,0 +1,36 @@
+# Firebase Setup Guide
+
+## Step 1: Create Firebase Project
+
+1. Go to [firebase.google.com](https://firebase.google.com)
+2. Click "Get Started"
+3. Create a new project named "soiree-event-app"
+4. Enable Google Analytics (optional)
+
+## Step 2: Set Up Realtime Database
+
+1. In Firebase Console, click "Build" → "Realtime Database"
+2. Click "Create Database"
+3. Choose region closest to you (EU for Europe)
+4. Start in "Test mode"
+
+## Step 3: Set Up Authentication
+
+1. Click "Build" → "Authentication"
+2. Click "Get Started"
+3. Enable "Email/Password"
+4. Enable "Google Sign-in"
+
+## Step 4: Set Up Storage
+
+1. Click "Build" → "Storage"
+2. Click "Get Started"
+3. Start in test mode
+
+## Step 5: Get Your Firebase Config
+
+1. Click ⚙️ (Settings) → "Project settings"
+2. Scroll to "Your apps"
+3. Click "</>" (Web icon)
+4. Copy the config
+5. Create `.env.local` in your root folder and paste:
